@@ -1,11 +1,27 @@
 # Third-party price data (raw responses and cleaned tables)
 data/raw/
 data/clean/
+data/external/
 
 # Local files not part of the project
 archive/
+
+# Credentials and private keys
 .env
+.env.*
+!.env.example
 *.key
+*.pem
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+credentials*.json
+service-account*.json
+secrets.json
+secrets.yaml
+secrets.yml
 
 # Python
 __pycache__/

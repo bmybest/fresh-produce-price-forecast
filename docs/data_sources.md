@@ -40,3 +40,10 @@ cell of about 10 km.
 
 Built in `notebooks/01_make_calendar.ipynb` from public rules: Thai public holidays (`holidays`), lunar festivals (`lunardate`),
 Qingming dates from published tables, and the Thai Meteorological Department seasons.
+
+## Thai retail diesel price
+
+Bangchak Corporation publishes a table of Bangkok retail fuel prices (baht per litre, without the local tax) for each year since 2017
+(`bangchak.co.th/th/oilprice/historical?year=<year>`). The standard diesel column (Hi Diesel S) matches the diesel B7 price of PTT
+on the same dates in the current EPPO price feed. The files are saved by hand as `data/external/bangchak_<year>.csv` and turned into a daily
+series in notebook 13. The site is protected by bot detection, so the tables are not downloaded by script. Not committed to git.
